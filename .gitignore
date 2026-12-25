@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Gizli bilgiler
+.env
+.env.*
+.streamlit/secrets.toml
+
+# models/best_model.joblib ile birebir aynı kopyalar.
+# Not defteri pipeline.joblib dosyasını yeniden üretir,
+# uygulama app/ içinde model bulamazsa models/ klasörüne bakar.
+app/best_model.joblib
+models/pipeline.joblib
+
+# Editör, işletim sistemi ve paketler
+.vscode/
+.idea/
+.claude/
+desktop.ini
+Thumbs.db
+.DS_Store
+*.zip
